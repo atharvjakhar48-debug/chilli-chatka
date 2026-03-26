@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    /* Dark restaurant theme */
+    --background: 0.22 0.01 220;
+    --foreground: 0.96 0.005 220;
+    --card: 0.27 0.015 220;
+    --card-foreground: 0.96 0.005 220;
+    --popover: 0.27 0.015 220;
+    --popover-foreground: 0.96 0.005 220;
+    --primary: 0.65 0.18 45;
+    --primary-foreground: 0.17 0.01 220;
+    --secondary: 0.33 0.015 220;
+    --secondary-foreground: 0.96 0.005 220;
+    --muted: 0.27 0.015 220;
+    --muted-foreground: 0.71 0.02 220;
+    --accent: 0.65 0.18 45;
+    --accent-foreground: 0.17 0.01 220;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.33 0.015 220;
+    --input: 0.33 0.015 220;
+    --ring: 0.65 0.18 45;
+    --chart-1: 0.65 0.18 45;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.17 0.01 220;
+    --sidebar-foreground: 0.96 0.005 220;
+    --sidebar-primary: 0.65 0.18 45;
+    --sidebar-primary-foreground: 0.17 0.01 220;
+    --sidebar-accent: 0.27 0.015 220;
+    --sidebar-accent-foreground: 0.96 0.005 220;
+    --sidebar-border: 0.33 0.015 220;
+    --sidebar-ring: 0.65 0.18 45;
+
+    /* Custom restaurant tokens */
+    --spice-orange: 0.65 0.18 45;
+    --charcoal-dark: 0.22 0.01 220;
+    --charcoal-darkest: 0.17 0.01 220;
+    --charcoal-card: 0.27 0.015 220;
+    --text-primary: 0.96 0.005 220;
+    --text-secondary: 0.71 0.02 220;
+    --border-subtle: 0.33 0.015 220;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Poppins", sans-serif;
+    background-color: #1f2326;
+    color: #f2f4f6;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
